@@ -1,1 +1,3 @@
-d0d9edd872cca09ae63f8a4f0afb71a944966c08eb160bb31b03b4e529c9624f  tela-te-speed-windows-x86_64-cu134.zip
+# TE-Speed-Tela v1.0 (Tela 0.6.3)
+c4467520508ad1d56501f0ce6ffef8b73bb97de3be7789c9e7f339a3aac0ffe4  tela-te-speed-windows-x86_64-cu134.zip
+8b900d19d546aca013368645a7a8ffecebb65394a22f43aba3347deaf549060c  tela-te-speed.exe
